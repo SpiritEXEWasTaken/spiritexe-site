@@ -1,5 +1,13 @@
 # SpiritEXE site
 
+![License: not set](https://img.shields.io/badge/license-not%20set-lightgrey)
+![JavaScript](https://img.shields.io/badge/JavaScript-Cloudflare%20Workers-F38020?logo=cloudflare&logoColor=white)
+![Mostly coded by Claude Code](https://img.shields.io/badge/mostly%20coded%20by-Claude%20Code-D97757)
+![Last commit](https://img.shields.io/github/last-commit/SpiritEXEWasTaken/spiritexe-site)
+
+> [!WARNING]
+> **Mostly coded by Claude Code.** This project was written mostly by an AI coding assistant and only lightly reviewed by a human. It is a public website with a Worker and an admin page, so read the code and test it before you deploy it to your own Cloudflare account.
+
 The SpiritEXE website, on Cloudflare Workers (free plan): the studio page, the Lanternfall beta
 download (unlocked with a beta key), the admin page for releasing versions and making beta keys,
 and the RGS pages under `/rgs`.
