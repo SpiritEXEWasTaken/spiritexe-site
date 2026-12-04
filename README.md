@@ -2,7 +2,7 @@
 
 ![License: not set](https://img.shields.io/badge/license-not%20set-lightgrey)
 ![JavaScript](https://img.shields.io/badge/JavaScript-Cloudflare%20Workers-F38020?logo=cloudflare&logoColor=white)
-![AI-assisted](https://img.shields.io/badge/AI--assisted-Claude%20Code-D97757)
+![AI-assisted](https://img.shields.io/badge/AI--assisted-Claude%20Code-D97757?logo=claude&logoColor=white)
 ![Last commit](https://img.shields.io/github/last-commit/SpiritEXEWasTaken/spiritexe-site)
 
 > [!WARNING]
